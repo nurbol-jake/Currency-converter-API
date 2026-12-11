@@ -2,7 +2,7 @@ Currency Converter with API Integration
 
 Простой конвертер валют с курсами в реальном времени. Интерфейс сделан по макету из Figma.
 
-Сайт:https://nurbol-jake.github.io/Currency-converter-API-project/
+Сайт: https://nurbol-jake.github.io/Currency-converter-API/
 
 Макет: Figma — https://www.figma.com/design/hGBBRtwuyja2XkFBHy7hC9/Currency-Converter--Community-?node-id=0-1&p=f&t=uLdPPzqXzNQfgtC6-0
 
