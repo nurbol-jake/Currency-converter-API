@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Currency Converter</title>
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Currency Converter</h1>
+    <p class="subtitle">Check live rates, set rate alerts, receive notifications and more.</p>
+
+    <form id="converter-form" class="card">
+      <div class="block">
+        <div class="label">Amount</div>
+        <div class="row">
+          <span class="flag" id="from-flag"></span>
+          <div class="select-wrap">
+            <select id="from" aria-label="From currency"></select>
+          </div>
+          <input type="number" id="amount" min="0" step="0.01" value="1000" required />
+        </div>
+      </div>
+
+      <div class="divider">
+        <button type="button" id="swap" class="swap" aria-label="Swap currencies">⇅</button>
+      </div>
+
+      <div class="block">
+        <div class="label">Converted Amount</div>
+        <div class="row">
+          <span class="flag" id="to-flag"></span>
+          <div class="select-wrap">
+            <select id="to" aria-label="To currency"></select>
+          </div>
+          <input type="text" id="result" readonly placeholder="0.00" />
+        </div>
+      </div>
+    </form>
+
+    <div class="rate-block">
+      <p class="rate-label">Indicative Exchange Rate</p>
+      <p id="rate-info" class="rate"></p>
+    </div>
+
+    <p id="error" class="error hidden"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
